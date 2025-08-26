@@ -81,10 +81,10 @@ iframe {
   border-radius: 1.5em;
   border: 200px;
   padding: 0px;
-  margin-right: 10px;
+  margin-right: 50px;
   margin-left: 10px;
-  width: 15.5cm;
-  height: 15.5cm;
+  width: 16.5cm;
+  height: 14.5cm;
   transition: scale(1.1);
 }
 
@@ -93,6 +93,6 @@ iframe:hover {
   opacity: 1;
 }
 
-.Highlight {
+.highlight {
   color: gold;
 }
