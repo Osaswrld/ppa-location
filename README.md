@@ -1,4 +1,4 @@
-# 🌍 BG Technical Location Page
+# 🌍 PPA Location Page
 
 A modern, responsive **location page** with typewriter animations and an interactive Google Maps embed for **BG Technical Limited**.  
 
@@ -54,7 +54,7 @@ h1::after { ... }
 
 📸 Preview
 
-BG Technical Limited – Global presence, local service
+ PPA Limited – Global presence, local service
 
 
 ✅ I:  
