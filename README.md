@@ -1,6 +1,6 @@
 # 🌍 PPA Location Page
 
-A modern, responsive **location page** with typewriter animations and an interactive Google Maps embed for **BG Technical Limited**.  
+A modern, responsive **location page** with typewriter animations and an interactive Google Maps embed for **PPA**.  
 
 ![BGT Office Location Preview](img/image.png)
 
